@@ -67,3 +67,6 @@
     right: 0;
   }
 }
+.project-list.project-list-large h2 {
+  letter-spacing: 0 !important;
+}
